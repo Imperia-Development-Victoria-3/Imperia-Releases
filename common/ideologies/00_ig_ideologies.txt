@@ -128,6 +128,7 @@ ideology_individualist = {
 	lawgroup_labour_associations = {
 		law_combination_acts = approve
 		law_guild_system = strongly_disapprove
+		law_factory_councils = strongly_disapprove
 		law_anti_strike_laws = neutral
 		law_corporatized_unions = neutral
 		law_right_to_associate = strongly_disapprove
@@ -186,7 +187,6 @@ ideology_hierarchic = {
 		law_racial_segregation = neutral
 		law_cultural_exclusion = neutral
 		law_multicultural = disapprove
-		law_true_multicultural = strongly_disapprove
 	}
 	lawgroup_caste_hegemony = {
 		law_hindu_caste_enforced = strongly_approve
@@ -353,7 +353,6 @@ ideology_isolationist = {
 		law_racial_segregation = approve
 		law_cultural_exclusion = neutral
 		law_multicultural = strongly_disapprove
-		law_true_multicultural = strongly_disapprove
 	}
 	lawgroup_trade_policy = {
 		law_isolationism = approve
@@ -538,7 +537,6 @@ ideology_jingoist = {
 ideology_liberal = {
 	icon = "gfx/interface/icons/ideology_icons/liberal.dds"
 	lawgroup_citizenship = {
-		law_true_multicultural = strongly_disapprove
 		law_multicultural = strongly_disapprove
 		law_subjecthood = strongly_disapprove
 		law_ethnostate = strongly_disapprove
@@ -674,6 +672,7 @@ ideology_proletarian = {
 		law_anti_strike_laws = disapprove
 		law_corporatized_unions = neutral
 		law_right_to_associate = approve
+		law_factory_councils = strongly_approve
 	}
 }
 
@@ -706,7 +705,6 @@ ideology_egalitarian = {
 		law_racial_segregation = neutral
 		law_cultural_exclusion = neutral
 		law_multicultural = approve
-		law_true_multicultural = strongly_approve
 	}
 }
 
@@ -826,15 +824,15 @@ ideology_reactionary = {
 		law_racial_segregation = approve
 		law_cultural_exclusion = neutral
 		law_multicultural = strongly_disapprove
-		law_true_multicultural = strongly_disapprove
 	}
 	
 	lawgroup_labour_associations = {
-		law_combination_acts = neutral
+		law_combination_acts = approve
 		law_guild_system = approve
 		law_anti_strike_laws = neutral
 		law_corporatized_unions = neutral
 		law_right_to_associate = disapprove
+		law_factory_councils = strongly_disapprove
 	}
 	
 	lawgroup_migration = {
@@ -981,5 +979,6 @@ ideology_corporatist = {
 		law_anti_strike_laws = approve
 		law_corporatized_unions = strongly_approve
 		law_right_to_associate = disapprove
+		law_factory_councils = strongly_disapprove
 	}
 }

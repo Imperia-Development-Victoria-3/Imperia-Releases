@@ -21,6 +21,7 @@ combat_unit_type_frigate = {
 	battle_modifier = {
 		unit_offense_add = 10
 		unit_defense_add = 15
+		unit_blockade_add = 10
 		unit_morale_loss_add = 10
 	}
 	unlocking_technologies = {
@@ -51,6 +52,7 @@ combat_unit_type_monitor = {
 	battle_modifier = {
 		unit_offense_add = 30	#20
 		unit_defense_add = 30	#20
+		unit_blockade_add = 20
 		unit_morale_loss_add = 8
 		unit_convoy_defense_mult = 0.2
 		unit_kill_rate_add = 0.5
@@ -60,7 +62,7 @@ combat_unit_type_monitor = {
 		military_formation_movement_speed_mult = 0.2
 	}
 	unlocking_technologies = {
-		monitor_tech
+		monitors_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/capital_ships_monitor.dds"
@@ -87,6 +89,7 @@ combat_unit_type_destroyer = {
 	battle_modifier = {
 		unit_offense_add = 45	#25
 		unit_defense_add = 65	#40
+		unit_blockade_add = 30
 		unit_morale_loss_add = 6
 		unit_convoy_defense_mult = 0.35
 		unit_kill_rate_add = 0.5
@@ -96,7 +99,7 @@ combat_unit_type_destroyer = {
 		military_formation_movement_speed_mult = 0.2
 	}
 	unlocking_technologies = {
-		destroyer
+		destroyers_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/light_ships_destroyer.dds"
@@ -126,6 +129,7 @@ combat_unit_type_scout_cruiser = {
 	battle_modifier = {
 		unit_offense_add = 100	#60
 		unit_defense_add = 100	#60
+		unit_blockade_add = 40
 		unit_morale_loss_add = 6
 		unit_convoy_defense_mult = 0.5
 		unit_kill_rate_add = 0.5
@@ -135,7 +139,7 @@ combat_unit_type_scout_cruiser = {
 		military_formation_movement_speed_mult = 0.2
 	}
 	unlocking_technologies = {
-		dreadnought
+		scout_cruisers_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/light_ships_scout_cruiser.dds"
@@ -160,6 +164,7 @@ combat_unit_type_man_o_war = {
 	battle_modifier = {
 		unit_offense_add = 25
 		unit_defense_add = 25
+		unit_blockade_add = 100
 		unit_morale_loss_add = 10
 		unit_convoy_raiding_mult = -0.5
 	}
@@ -191,6 +196,7 @@ combat_unit_type_ironclad = {
 	battle_modifier = {
 		unit_offense_add = 60	#45
 		unit_defense_add = 60	#45
+		unit_blockade_add = 200
 		unit_morale_loss_add = 8
 		unit_convoy_raiding_mult = -0.5
 		unit_kill_rate_add = 0.5
@@ -200,7 +206,7 @@ combat_unit_type_ironclad = {
 		military_formation_movement_speed_mult = -0.2
 	}
 	unlocking_technologies = {
-		ironclad_tech
+		ironclads_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/capital_ships_ironclad.dds"
@@ -229,6 +235,7 @@ combat_unit_type_dreadnought = {
 	battle_modifier = {
 		unit_offense_add = 125	#80
 		unit_defense_add = 125	#80
+		unit_blockade_add = 400
 		unit_morale_loss_add = 6
 		unit_convoy_raiding_mult = -0.5
 		unit_kill_rate_add = 0.5
@@ -238,7 +245,7 @@ combat_unit_type_dreadnought = {
 		military_formation_movement_speed_mult = -0.2
 	}
 	unlocking_technologies = {
-		dreadnought
+		dreadnoughts_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/capital_ships_dreadnought.dds"
@@ -265,8 +272,9 @@ combat_unit_type_battleship = {
 		goods_input_oil_add = 6	#0
 	}
 	battle_modifier = {
-		unit_offense_add = 200	#100
-		unit_defense_add = 200	#100
+		unit_offense_add = 200	# 100
+		unit_defense_add = 200	# 100
+		unit_blockade_add = 500
 		unit_morale_loss_add = 4
 		unit_convoy_raiding_mult = -0.5
 		unit_kill_rate_add = 0.5
@@ -276,7 +284,7 @@ combat_unit_type_battleship = {
 		military_formation_movement_speed_mult = -0.2
 	}
 	unlocking_technologies = {
-		battleship_tech
+		battleships_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/capital_ships_battleship.dds"
@@ -299,13 +307,14 @@ combat_unit_type_torpedo_boat = {
 	battle_modifier = {
 		unit_offense_add = 65	#40
 		unit_defense_add = 45	#25
+		unit_blockade_add = 30
 		unit_morale_loss_add = 8
 		unit_convoy_raiding_mult = 0.1
 		unit_kill_rate_add = 0.5
 		unit_recovery_rate_add = 0.5
 	}
 	unlocking_technologies = {
-		self_propelled_torpedoes
+		torpedo_boats_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/light_ships_torpedo_boat.dds"
@@ -332,6 +341,7 @@ combat_unit_type_submarine = {
 	battle_modifier = {
 		unit_offense_add = 100	#40
 		unit_defense_add = 75	#20
+		unit_blockade_add = 10
 		unit_morale_loss_add = 8
 		unit_convoy_raiding_mult = 1
 		unit_kill_rate_add = 0.5
@@ -341,7 +351,7 @@ combat_unit_type_submarine = {
 		military_formation_movement_speed_mult = 0.2
 	}
 	unlocking_technologies = {
-		submarine
+		submarines_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/support_ships_submarine.dds"
@@ -370,6 +380,7 @@ combat_unit_type_carrier = {
 	battle_modifier = {
 		unit_offense_add = 150	#65
 		unit_defense_add = 95	#40
+		unit_blockade_add = 500
 		unit_morale_loss_add = 6
 		unit_convoy_defense_mult = 0.25
 		unit_kill_rate_add = 0.5
@@ -379,7 +390,7 @@ combat_unit_type_carrier = {
 		military_formation_movement_speed_mult = -0.2
 	}
 	unlocking_technologies = {
-		carrier_tech
+		carriers_timegate_technology
 	}
 	combat_unit_image = {
 		texture = "gfx/unit_illustrations/support_ships_carrier.dds"

@@ -207,7 +207,7 @@ je_sick_man_army = {
 		has_technology_researched = napoleonic_warfare
 		any_scope_building = {
 			filter = {
-				is_building_type = building_barracks
+				is_building_type = building_barrack
 			}
 			NOR = {
 				building_has_goods_shortage = yes
@@ -517,7 +517,6 @@ je_sick_man_liberal_separatism = {
 		OR = {
 			has_law_or_variant = law_type:law_cultural_exclusion
 			has_law_or_variant = law_type:law_multicultural
-			has_law_or_variant = law_type:law_true_multicultural
 		}
 	}
 	on_complete = {
@@ -557,7 +556,6 @@ je_sick_man_liberal_separatism = {
 					OR = {
 						has_law_or_variant = law_type:law_cultural_exclusion
 						has_law_or_variant = law_type:law_multicultural
-						has_law_or_variant = law_type:law_true_multicultural
 					}
 				}
 				change_variable = {
@@ -1007,7 +1005,7 @@ je_sick_man_syria = {
 				OR = {
 					AND = {
 						exists = c:EGY
-						c:EGY = {
+						c:EGY ?= {
 							is_subject_of = ROOT
 						}
 					}
@@ -1055,7 +1053,7 @@ je_sick_man_egypt = {
 		OR = {
 			AND = {
 				exists = c:EGY
-				c:EGY = {
+				c:EGY ?= {
 					is_subject_of = ROOT
 				}
 			}

@@ -20,7 +20,7 @@
 		scope:target_country = {
 			NOT = { is_subject_of = root }
 			NOT = { is_country_type = decentralized }
-			country_is_in_north_america = yes
+			is_in_geographic_region = geographic_region_north_america
 			OR = {
 				country_has_primary_culture = cu:yankee
 				country_has_primary_culture = cu:dixie
@@ -79,9 +79,13 @@ dp_imperia_great_war = {
 		}
 	}
 	
-	on_war_begins = {}
+	on_war_begins = {
+		set_global_variable = great_war_happened	# Allows multiple units and mobilization options
+	}
 	
-	on_war_end = {}
+	on_war_end = {
+		set_global_variable = great_war_over	# Enables heavy tanks and (potentially) other post-war techs
+	}
 }
 
 dp_imperia_gutter_german_revolt = {
